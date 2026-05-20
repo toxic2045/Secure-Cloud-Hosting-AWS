@@ -4,7 +4,8 @@ An enterprise-grade, highly available, and secure static web application archite
 
 # 🏗️ Architectural Topology
 
-<img width="1408" height="768" alt="architecture working" src="https://github.com/user-attachments/assets/f0c7fc5b-78a3-4e0a-b036-db4255aeeff4" />
+<img width="1408" height="768" alt="architecture working" src="https://github.com/user-attachments/assets/93eb8227-f4d9-4f61-99ae-247c6f6a0f68" />
+
 
 
 ## 🚀 Executive Summary & Core Intentions
